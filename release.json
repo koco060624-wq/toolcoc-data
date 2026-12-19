@@ -1,0 +1,14 @@
+{
+  "published": true,
+  "version": "v2.9.4",
+  "file_name": "ThanhLongToolCOC_v2.9.4.exe",
+  "download_url": "https://github.com/koco060624-wq/toolcoc-data/releases/download/v2.9.4/ThanhLongToolCOC_v2.9.4.exe",
+  "changelog": "- Cập nhật tính năng mới & bộ ảnh templates\n- Tối ưu ổn định trên giả lập",
+  "sha256": "4d44aaa45a240a33036db4a603616aaa28e29e343471124e04fb98e206c4f001",
+  "file_size": 61688832,
+  "templates_url": "",
+  "templates_sha256": "",
+  "templates_size": 0,
+  "templates_count": 0,
+  "published_at": 1797710503.0379713
+}
